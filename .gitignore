@@ -16,3 +16,5 @@
 .ipynb_checkpoints/
 __pycache__/
 *.pyc
+*.ova
+*.ova
